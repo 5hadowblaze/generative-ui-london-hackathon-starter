@@ -125,7 +125,7 @@ are sufficient; we do NOT need to ship a shared key.
 | `@ag-ui/core` | `^0.0.53` | AG-UI core types; added alongside `@ag-ui/client` for the pdf-analyst default demo |
 | `pdfjs-dist` | `^4.10.38` | Client-side PDF parse for the pdf-analyst default demo |
 | `recharts` | `^3.7.0` | Charts rendered by the A2UI catalog (bar/line/donut/scatter) |
-| `next` | `16.1.6` (exact) | — |
+| `next` | `16.5.3` (exact) | — |
 | `react` / `react-dom` | `19.2.4` (exact) | Tightened from caret in A5 |
 | `@ag-ui/a2a-middleware` | (added in Workstream B) | — |
 
